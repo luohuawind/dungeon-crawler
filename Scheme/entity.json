@@ -1,0 +1,44 @@
+{
+    "$schema": "https://json-schema.org/draft-07/schema#",
+    "title": "Entity Schema",
+    "description": "Schema for defining entities in the Dungeon Crawler World.",
+    "type": "object",
+    "properties": {
+        "level": {
+            "type": "integer",
+            "description": "The level of the entity. THIS SHOULD NOT BE USED FOR ENTITIES THAT HAVE DYNAMIC LEVELLING."
+        },
+        "skills": {
+            "type": "array",
+            "description": "A list of skills associated with the entity.",
+            "$comment": "Each skill should match an existing skill in the skills folder."
+        },
+        "spells": {
+            "type": "array",
+            "description": "A list of spells associated with the entity.",
+            "$comment": "Each spell should match an existing spell in the spells folder."
+        },
+        "effects": {
+            "type": "array",
+            "description": "A list of effects associated with the entity.",
+            "$comment": "Each effect should match an existing effect in the effects folder."
+        },
+        "items": {
+            "type": "array",
+            "description": "A list of items associated with the entity.",
+            "$comment": "Each item should match an existing item in the items folder."
+        },
+        "benefits": {
+            "type": "object",
+            "description": "A dictionary of benefits associated with the entity.",
+            "$comment": "Each benefit should match an existing benefit in the benefits folder."
+        }
+    },
+    "additionalProperties": {
+        "$ref": "Common.json#/properties"
+    },
+    "required": [
+        "name",
+        "description"
+    ]
+}

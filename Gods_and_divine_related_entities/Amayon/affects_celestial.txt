@@ -1,0 +1,1 @@
+Celestial items in the presence of Amayon will make all fire based attacks of their wielder use sheol file instead.

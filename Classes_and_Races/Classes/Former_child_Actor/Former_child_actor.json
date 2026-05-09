@@ -1,0 +1,19 @@
+{
+  "requirements": [
+    {
+      "Views": 1000000000000
+    }
+  ],
+  "name": "Former child Actor",
+  "description": "Classes_and_Races/Classes/Former_child_Actor/Description.md",
+  "skills": [
+    {
+      "name": "Cockroach",
+      "level": 5
+    },
+    {
+      "name": "Character actor",
+      "level": 3
+    }
+  ]
+}

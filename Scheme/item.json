@@ -1,0 +1,34 @@
+{
+    "$schema": "https://json-schema.org/draft-07/schema#",
+    "title": "Item Schema",
+    "description": "Schema for defining items in Dungeon Crawler World.",
+    "type": "object",
+    "properties": {
+        "skills": {
+            "type": "object",
+            "description": "A dictionary of skills and values associated with the item.",
+            "$comment": "Each skill should match an existing skill in the skills folder."
+        },
+        "spells": {
+            "type": "object",
+            "description": "A dictionary of spells and values associated with the item.",
+            "$comment": "Each spell should match an existing spell in the spells folder."
+        },
+        "equippable": {
+            "type": "boolean",
+            "description": "Is this item able to be equipped."
+        },
+        "benefits": {
+            "type": "object",
+            "description": "A dictionary of benefits associated with the item.",
+            "$comment": "Each benefit should match an existing benefit in the benefits folder."
+        }
+    },
+    "additionalProperties": {
+        "$ref": "Common.json#/properties"
+    },
+    "required": [
+        "name",
+        "description"
+    ]
+}
